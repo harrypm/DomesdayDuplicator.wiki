@@ -1,38 +1,10 @@
-## Hardware Gain Configureation
-
-The duplicator has only one point of physical control this is a 4 DIP switch that controls the gain state of the amplifyer.
-
-`0000` is `1-2-3-4` dips, In orientation to bottom numbers `up is 1` and `down is 0`
-
-All selected in this up position is 1111 or 2.02 Minimum Gain When dip’s 2-3-4 are down it's 1000 this is the maximum gain of 8.5, the table below shows all possible positions.
-
-![](assets/user/dip_switch_config.JPG)
-
-|**Configuration**|**Switch Position**|**Gain**|
-|-----------------|-------------------|--------|
-|15               |1111               |2.02    |
-|7                |0111               |2.17    |
-|11               |1011               |2.27    |
-|13               |1101               |2.45    |
-|3                |0011               |2.54    |
-|14               |1110               |2.59    |
-|5                |0101               |2.79    |
-|6                |0110               |3.02    |
-|9                |1001               |3.04    |
-|10               |1010               |3.34    |
-|1                |0001               |3.8     |
-|12               |1100               |4       |
-|2                |0010               |4.4     |
-|4                |0100               |6       |
-|8                |1000               |8.5     |
-
-
 ## DdD GUI Application
 
 
 The DomesdayDuplicator application is a complete graphical user interface for the Domesday Duplicator USB 3.0 capture device.  The application is designed for the Ubuntu distribution and is GPLv3 open-source.  The application supports one-click LaserDisc RF capture as well as a host of additional features for more advanced capture requirements and control automation.
 
-![](assets/user/Main_Window_Updated.png)
+<img src="assets/images/GIF/DdD-App-Windows-Capturing.gif" width="400" height="">
+
 
 *The DomesdayDuplicator Application*
 
@@ -40,11 +12,11 @@ As well as supporting high-speed USB 3.0 communication with the Domesday Duplica
 
 Serial control allows the application to provide fully automatic capture of LaserDiscs either in part or as a whole.
 
-The developed for environment for the application is currently Ubuntu 20.04 LTS. The application usually works well on other GNU/Linux distributions alongside MacOS and Windows but if you are reporting a problem, please try to reproduce it in the supported environment first.
-
 
 ## Installing the software
 
+
+The developed for environment for the application is currently Ubuntu 20.04 LTS. The application usually works well on other GNU/Linux distributions alongside MacOS and Windows but if you are reporting a problem, please try to reproduce it in the supported environment first.
 
 <details closed>
 
@@ -158,7 +130,39 @@ Real-time scheduling and memory locking are commonly used by audio and video app
 </details>
 
 
-# Configuring The Application
+# Hardware Gain Configureation
+
+
+The duplicator has only one point of physical control this is a 4 DIP switch that controls the gain state of the amplifyer.
+
+`0000` is `1-2-3-4` dips, In orientation to bottom numbers `up is 1` and `down is 0`
+
+All selected in this up position is 1111 or 2.02 Minimum Gain When dip’s 2-3-4 are down it's 1000 this is the maximum gain of 8.5, the table below shows all possible positions.
+
+<img src="assets/user/dip_switch_config.JPG" width="300" height="">
+
+
+| **Configuration** | **Switch Position** | **Gain** |
+| ----------------- | ------------------- | -------- |
+| 15                | 1111                | 2.02     |
+| 7                 | 0111                | 2.17     |
+| 11                | 1011                | 2.27     |
+| 13                | 1101                | 2.45     |
+| 3                 | 0011                | 2.54     |
+| 14                | 1110                | 2.59     |
+| 5                 | 0101                | 2.79     |
+| 6                 | 0110                | 3.02     |
+| 9                 | 1001                | 3.04     |
+| 10                | 1010                | 3.34     |
+| 1                 | 0001                | 3.8      |
+| 12                | 1100                | 4        |
+| 2                 | 0010                | 4.4      |
+| 4                 | 0100                | 6        |
+| 8                 | 1000                | 8.5      |
+
+
+
+# The Application User Guide 
 
 
 The first time you use the Domesday Duplicator application, it is important to ensure that your configuration is correct.  To configure the application simply select 'Edit' from the menu bar and click on 'Preferences'.  You will see the following window:
