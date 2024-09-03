@@ -44,7 +44,7 @@ If assembled with the DdD / DE0 Nano, disassemble them with vertical pulling. Yo
 
 1) Ensure `FX3 SDK 1.3.4` is installed.
 
-2) Move the red/orange jumper connector from the VBUS_JUMPER pins (below the USB port) onto the PMODE J4 pins (in the middle of the board) in order to bridge them and enable flashing.
+2) Add a new or us the red/orange jumper connector from the `VBUS_JUMPER` pins (below the USB port) onto the `PMODE J4` pins (in the middle of the board) in order to bridge J4 which enables flashing.
 
 3) Connect the FX3 via the USB 3.0 Type-B cable. DO NOT use the USB 2.0 mini as then the board will fail to flash.
 
