@@ -3,13 +3,13 @@
 
 This is the firmware flashing guide and basic software user guide.  
 
-This is based around Windows 10, but Linux or MacOS is recommended due to libusb issues on windows.
+This is based around Windows 10, but Linux or MacOS is recommended for capture due to libusb issues on Windows.
 
 
 ## Software To Install
 
 
-[Download Software & Firmware Bundle Here!](https://drive.google.com/open?id=14P6OotDU7d2wc-lLOAZQz7B0Pu4XqCc7\&)
+[Download Software & Firmware Bundle Here!](https://drive.google.com/file/d/1rqnqQy7h8KjSP-bJ-Y6uXyeQgXAMRrB6/view?usp=drivesdk)
 
 - `FX3 SDK Setup 1.3.4.exe`
 - `dotnetfx35.exe`  
