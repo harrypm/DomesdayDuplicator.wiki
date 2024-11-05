@@ -3,7 +3,12 @@
 
 The DdD is a plug-and-play RF capture tool 40msps 10-bit ADS825 ADC & OPA690 amp with a simple capture & control GUI.
 
-Software is built maily for Linux but MacOS is supported alongside Windows support.
+Software is built mainly for Linux but MacOS is supported alongside Windows support.
+
+> [!CAUTION]
+> - The Ddd is also suitable for use capturing many other single channel FM RF based formats, such as Video8/Hi8 & Betamax NTSC.
+> 
+> - However VHS, Betamax PAL and other formats require multible ADC channels for Video RF & HiFi audio (and Baseband or Linear audio) please look at the [Clockgen Mod](https://github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod) & the new [MISRC](https://github.com/Stefan-Olt/MISRC/) for this.
 
 
 # The PCB
@@ -54,6 +59,9 @@ Select `PCB+Assembly`
 ## Step 3
 
 
+> [!TIP]  
+> `Right Click` --> `Open Image in new Tab` to see the images fully and clearly to ensure you don't miss anything.
+
 You will see a order page pop up.
 
 - Selection box 2 (highlighted in RED) should have quantity set to 1 to build a single complete DdD PCB.
@@ -63,6 +71,9 @@ You will see a order page pop up.
 > You will have 4 spare extra PCBs with your order, as the mimium you can order is 5 PCBs. 
 
 <img src="assets/images/DdD-Fab/DdD-Fab-Order-Page.png" width="500" height="">
+
+> [!CAUTION]  
+> If the box in RED is set to the default 5 units you will be quoted for 5 fully parts populated units instead of just 1 single unit, don't worry if you make this mistake just email there support, and they will change the order for you before payment. 
 
 
 ## Step 4
