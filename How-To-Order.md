@@ -8,15 +8,15 @@ Software is built mainly for Linux but MacOS is supported alongside Windows supp
 > [!CAUTION]
 > - The Ddd is also suitable for use capturing many other single channel FM RF based formats, such as Video8/Hi8 & Betamax NTSC.
 > 
-> - However VHS, Betamax PAL and other formats require multible ADC channels for Video RF & HiFi audio (and Baseband or Linear audio) please look at the [Clockgen Mod](https://github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod) & the new [MISRC](https://github.com/Stefan-Olt/MISRC/) for this.
+> - However VHS, Betamax PAL and other formats require multiple ADC channels for Video RF & HiFi audio (and Baseband or Linear audio) please look at the [Clockgen Mod](https://github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod) & the new [MISRC](https://github.com/Stefan-Olt/MISRC/) for this.
 
 
 # The PCB
 
 
-Today we have a PCBway shared project that handles all the tehcnical details allowing anyone to have the DdD main PCB fabraicted populated with parts soldered and shipped to them directly at cost with no markup.
+Today we have a PCBway shared project that handles all the technical details allowing anyone to have the DdD main PCB fabricated populated with parts soldered and shipped to them directly at cost with no markup.
 
-`Cost: 90-125USD` (Relative to infaltion & shipping)
+`Cost: 90-125USD` (Relative to inflation & shipping)
 
 `Total Cost: 290-330USD` (upto 350USD if DE0 price is high)
 
@@ -24,9 +24,9 @@ Today we have a PCBway shared project that handles all the tehcnical details all
 ## Step 1
 
 
-Firstly aquire the 2 off-shelf development boards.
+Firstly acquire the 2 off-shelf development boards.
 
-Please do look around, local venders can be cheeper and you can also get these boards a fair bit more cheeper if your with a educational institution or work for one.
+Please do look around, local vendors can be cheaper, same applies if your with a educational institution or work for one.
 
 [FX3 - Digikey](https://www.digikey.com/en/products/detail/infineon-technologies/CYUSB3KIT-003/4989179?s=N4IgTCBcDaIMIE0CqBlAQgZgNIEkAqAtAAxEYgC6AvkA)
 
@@ -45,6 +45,7 @@ Terasic Inc.`
 > [!TIP]  
 > - FX3 comes with a USB 3.0 Type-B to Type-A cable.
 > - DE0 comes with a USB 2.0 Mini to Type-A cable.
+
 
 ##  Step 2
 
@@ -68,7 +69,7 @@ You will see a order page pop up.
 - You can change the base PCB colour with changing `solder mask` and text colour with `silkscreen` excluding the UV process options; these have no effect on cost or fabrication.
 
 > [!NOTE]  
-> You will have 4 spare extra PCBs with your order, as the mimium you can order is 5 PCBs. 
+> You will have 4 spare extra PCBs with your order, as the minimum you can order is 5 PCBs. 
 
 <img src="assets/images/DdD-Fab/DdD-Fab-Order-Page.png" width="500" height="">
 
@@ -94,10 +95,10 @@ Wait for parts quote and email conformation.
 
 - If issue with SRN8040-101M on pad L501, and asked to solder manually say yes, as the part will solder just fine and is for power filtering it's non-critical as long as its got soldered contact that's fine.
 
-- If issues with silkscreen solder bridges tell them to proceed anyways when emailed, as any standard colour change will work just fine and not affect soldering of parts.
+- If issues with solder mask bridges tell them "No solder mask bridge" and or to proceed anyway, as any standard colour change will work just fine and not affect soldering of parts 
 
 
-Before the PCB has final soldering done and is shipped form PCBway you will get a email with a photo, ensure this looks idential to this image below in terms of parts colour/placement. 
+Before the PCB has final soldering done and is shipped form PCBway you will get an email with a photo, ensure this looks identical to this image below in terms of parts colour/placement. 
 
 <img src="assets/images/DdD-Fab/DdD-New-PCBWay-Fab-Sony-ILCE-7RM3-2022.03.07-12.01.47.jpg" width="600" height="">
 
@@ -105,7 +106,7 @@ Before the PCB has final soldering done and is shipped form PCBway you will get 
 ## Step 6
 
 
-There is 2 2.54mm Headder pins on the DdD PCB that need to be cut flush. 
+There is two 2.54mm header pins on the DdD PCB that need to be cut flush. 
 
 Marked with RED boxes
 
@@ -149,13 +150,14 @@ You can find SLT files in the `03 3D-Case` folder of this repository.
 # Conformal Coating
 
 
+> [!NOTE]  
+> This for protecting your PCB from dust and contaminate like hair strands and finger oils, but if your DdD is in a case this is mostly irrelvent.
+
 PCBWay charges $100, and it costs $15 for a small jar. I'd recommend picking up some MG Chemicals 422C off amazon or whatever vendor stocks it in your region.
 
-It only takes a few minutes to do a fine coat on the legs of the components.
+It only takes a few minutes to do a fine coat on the legs of the components. (do not cover the DIP switch)
 
 To quickly dry its surface lift the board on some tin foil balls on a tray at 50°C in a fan oven to set the coating and let fully harden over 48 hours or let it air dry in a clean environment.
-
-I note this for protecting your PCB from dust and contaminatse like hair strands and finger oils, but if your DdD is in a case this is mostly irrelvent.
 
 
 # Page End

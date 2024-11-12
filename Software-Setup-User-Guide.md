@@ -16,19 +16,19 @@ Serial control allows the application to provide fully automatic capture of Lase
 ## Installing the software
 
 
-The developed for environment for the application is currently Ubuntu 20.04 LTS. The application usually works well on other GNU/Linux distributions alongside MacOS and Windows but if you are reporting a problem, please try to reproduce it in the supported environment first.
+The developed for environment for the application is currently Ubuntu 20.04 LTS. The application usually works well on other GNU/Linux distributions alongside MacOS and Windows.
+
+If you are reporting a problem, please try to reproduce it in the supported environment first.
 
 <details closed>
 
 <summary>Windows Installation</summary>
 <br>
 
-> [!WARNING]
-> Currently the Windows application has potential for sample dropouts, only Linux/MacOS is recommended for high value capturing you have been warned! 
 
 There is already pre-compiled ready to deploy 
 
-- [Windows Builds](https://github.com/TokugawaHeavyIndustries/DomesdayDuplicator-WinBuild/releases) 
+- [Windows Build](https://drive.google.com/file/d/10G9mYrEjb5m0hoBVxnn7At4KffKn2gNZ/view?usp=drivesdk) 
 
 Simply install the WinUSB driver via [ZigZag](https://zadig.akeo.ie/) and no further setup is required.
 
@@ -130,10 +130,10 @@ Real-time scheduling and memory locking are commonly used by audio and video app
 </details>
 
 
-# Hardware Gain Configureation
+# Hardware Gain Configuration
 
 
-The duplicator has only one point of physical control this is a 4 DIP switch that controls the gain state of the amplifyer.
+The duplicator has only one point of physical control this is a 4 DIP switch that controls the gain state of the amplifier.
 
 `0000` is `1-2-3-4` dips, In orientation to bottom numbers `up is 1` and `down is 0`
 
