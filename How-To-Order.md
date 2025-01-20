@@ -6,7 +6,7 @@ The DdD is a plug-and-play RF capture tool 40msps 10-bit ADS825 ADC & OPA690 amp
 Software is built mainly for Linux but MacOS is supported alongside Windows support.
 
 > [!CAUTION]
-> - The Ddd is also suitable for use capturing many other single channel FM RF based formats, such as Video8/Hi8 & Betamax NTSC.
+> - The DdD is also suitable for use capturing many other single channel FM RF based formats, such as Video8/Hi8 & Betamax NTSC.
 > 
 > - However VHS, Betamax PAL and other formats require multiple ADC channels for Video RF & HiFi audio (and Baseband or Linear audio) please look at the [Clockgen Mod](https://github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod) & the new [MISRC](https://github.com/Stefan-Olt/MISRC/) for this.
 
@@ -142,16 +142,16 @@ Ensure the correct orientation of PCBS and push them together after flashing.
 
 The DdD is not immune from stray RF and EMI, a shielded case is ideal to prevent this.
 
-M3 Nuts / Bolts and a screwdriver bit or allen key are required, along with copper tape for shield lining.
+M3 Nuts / Bolts and a screwdriver bit or Allen key are required, along with copper tape for shield lining.
 
-You can find SLT files in the `03 3D-Case` folder of this repository.
+You can find SLT files in [this repository](https://github.com/simoninns/DomesdayDuplicator-Case). 
 
 
 # Conformal Coating
 
 
 > [!NOTE]  
-> This for protecting your PCB from dust and contaminate like hair strands and finger oils, but if your DdD is in a case this is mostly irrelvent.
+> This for protecting your PCB from dust and contaminate like hair strands and finger oils, but if your DdD is in a case this is mostly irrelevant.
 
 PCBWay charges $100, and it costs $15 for a small jar. I'd recommend picking up some MG Chemicals 422C off amazon or whatever vendor stocks it in your region.
 
