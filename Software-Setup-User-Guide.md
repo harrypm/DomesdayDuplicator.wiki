@@ -28,7 +28,7 @@ If you are reporting a problem, please try to reproduce it in the supported envi
 
 There is already pre-compiled ready to deploy 
 
-- [Windows Build](https://drive.google.com/file/d/10G9mYrEjb5m0hoBVxnn7At4KffKn2gNZ/view?usp=drivesdk) 
+- [Windows Build](https://drive.google.com/file/d/10Hte6i0k5u6X9hX6CeV31xrPPbA5APJA/view) 
 
 Simply install the WinUSB driver via [ZigZag](https://zadig.akeo.ie/) and no further setup is required.
 
@@ -66,10 +66,12 @@ make install
 <summary>Linux Installation</summary>
 <br>
 
-Currently there is no appimage for the DdD app and building it with cmake is required alongside setup.
 
+There is already pre-compiled ready to deploy app, ready for [Ubuntu 22.04](https://drive.google.com/file/d/10G9mYrEjb5m0hoBVxnn7At4KffKn2gNZ/view),, but secondary setup is still required. 
 
-To compile the software on Ubuntu 22.04, (and simmaler Linux builds) you will need to run the following command to install the required dependencies:
+- [Ubuntu Build](https://drive.google.com/file/d/10Hte6i0k5u6X9hX6CeV31xrPPbA5APJA/view) 
+
+To compile the software on Ubuntu 22.04, (and similar Linux builds) you will need to run the following command to install the required dependencies:
 
     sudo apt install --no-install-recommends git cmake libgl-dev qt6-base-dev libqt6serialport6-dev libusb-1.0-0-dev qt6-multimedia-dev build-essential
 
@@ -78,7 +80,6 @@ The application source-code is available from the Domesday86 project Github.  I
     git clone https://github.com/simoninns/DomesdayDuplicator
 
 Once the software is downloaded, simply issue the following commands to compile the application:
-
 
     cd ~/DomesdayDuplicator/Linux-Application
     cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo .
