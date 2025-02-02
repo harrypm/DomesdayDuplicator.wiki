@@ -8,7 +8,7 @@ The Domesday Duplicator is a USB3-based DAQ capable of 40 million samples per se
 
 > The Domesday Duplicator (DdD) Rev 3.0 
 
-The hardware is a USB 3.0 based 10-bit analogue to digital converter originally designed to allow the backup of Domesday AIV LaserDiscs (as well as generic LaserDiscs) through the direct sampling of the FM RF data from the optical head (laser) pre-amplifyer stage of a LaserDisc player
+The hardware is a USB 3.0 based 10-bit analogue to digital converter originally designed to allow the backup of Domesday AIV LaserDiscs (as well as generic LaserDiscs) through the direct sampling of the FM RF data from the optical head (laser) pre-amplifier stage of a LaserDisc player
 
 It also supports capturing of other single channel formats such as Video8/Hi8 or BetaMax NTSC very well, but has been super-seeded in some regards by CX Cards with the Clockgen Mod & MISRC for multichannel format capture formats such as VHS.
 
