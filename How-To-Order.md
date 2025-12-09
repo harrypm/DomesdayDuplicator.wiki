@@ -11,12 +11,15 @@ Software is built mainly for Linux but MacOS is supported alongside Windows supp
 > - However VHS, Betamax PAL and other formats require multiple ADC channels for Video RF & HiFi audio (and Baseband or Linear audio) please look at the [Clockgen Mod](https://github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod) & the new [MISRC](https://github.com/Stefan-Olt/MISRC/) for this.
 
 
-# The PCB
+# The DdD PCB
+
+> [!TIP]  
+> You can [directly order built and tested Domesday Duplicator boards here](https://ko-fi.com/s/97b9410ba1) which can be drastically cheaper for USA orders due to the ongoing China/US tariff situation of 2025.
 
 
 Today we have a PCBway shared project that handles all the technical details allowing anyone to have the DdD main PCB fabricated populated with parts soldered and shipped to them directly at cost with no markup.
 
-`Cost: 90-125USD` (Relative to inflation & shipping)
+`Cost: 90-150USD` (Relative to inflation & shipping)
 
 `Total Cost: 290-330USD` (upto 350USD if DE0 price is high)
 
