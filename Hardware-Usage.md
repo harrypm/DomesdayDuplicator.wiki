@@ -1,4 +1,4 @@
-# Hardware Gain Configureation
+# Hardware Gain Configuration
 
 
 The duplicator has only one point of physical control this is a 4 DIP switch that controls the gain state of the amplifier.
