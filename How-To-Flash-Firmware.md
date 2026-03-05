@@ -3,7 +3,10 @@
 
 This is the firmware flashing guide and basic software user guide.  
 
-This is based around Windows 10, but Linux or MacOS is recommended for capture due to libusb issues on Windows.
+This is based around Windows 10.
+
+> [!NOTE]  
+> Linux is considered the native platform for the DdD, MacOS is also stable, but Windows can have issues if Windows file explorer windows are open during capture. 
 
 
 ## Software To Install
@@ -21,7 +24,7 @@ This is based around Windows 10, but Linux or MacOS is recommended for capture d
 
 - USB 2.0 Mini Cable - For flashing the DE0  
 - USB 3.0 Type-B Cable - For Flashing & using the FX3   
-- M3 Nuts / Bolts & screwdriver bit or allen key (if 3D printing a case)  
+- M3 Nuts / Bolts & screwdriver bit or allen key (if using a [3D printed case]())
 - Copper Tape (for shield lining a 3D printed case)
 
 > [!NOTE]  
@@ -108,8 +111,6 @@ Ensure `dotnetfx35` and `QuartusLiteSetup` are installed.
 
 Open Device Manager and check if the device is present and flashed properly.
 
-
-
 Use Windows DdD Device Driver \-\> zadig-2.5.exe \-\> WinUSB
 
 Or manually install the WinUSB driver to complete the DdD setup 
@@ -163,13 +164,10 @@ All selected in this up position is 1111 or 2.02 Minimum Gain When dip’s 2-3-4
 - The DdD is not immune from stray RF and EMI, a shielded case is ideal to prevent this.
 
 
-# Capture Application Setup
+# Capture Application
 
 
-Downloads:
-
-| [Windows](https://github.com/TokugawaHeavyIndustries/DomesdayDuplicator-WinBuild/releases/tag/v2.3) | [Linux](https://github.com/simoninns/DomesdayDuplicator/wiki/User-Guide\#installation) | [MacOS](https://github.com/tzaeli/DomesdayDuplicator/releases) |
-|---|---|---|
+[Releases](https://github.com/harrypm/DomesdayDuplicator/releases/tag/V2.4)
 
 
 ## RF Capture Modes 
@@ -179,7 +177,7 @@ Downloads:
 
 40msps `.raw` (singed 16-bit raw)
 
-10msps `.cds` (4:1 decimated not used/supported anymore0
+10msps `.cds` (4:1 decimated not used/supported by anything)
 
 
 ## Proper Readout Measurement
@@ -192,7 +190,7 @@ In order to assemble the boards, you will need to cut two pins on the DdD board 
 Simply line up the boards and press carefully in the centre and sides to push the pin headers together.
 
 
-DomesdayDuplicator should now show up in Device Nanager.
+DomesdayDuplicator should now show up in Device Manager.
 
 
 DdD USB Device Driver Install (Windows) - required to re-do on each new system.
