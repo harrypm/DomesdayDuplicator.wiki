@@ -3,7 +3,6 @@
 
 <img src="assets/hardware/Domes-Day-Duplicator-Rev3-Trasparent-ver-harrypm.png" width="400" height="">
 
-
 The Domesday Duplicator (DdD) is a USB 3.0 hardware solution originally built for capturing LaserDiscs RF at 40msps 10-bit.
 
 > [!CAUTION]
@@ -13,7 +12,9 @@ The Domesday Duplicator (DdD) is a USB 3.0 hardware solution originally built fo
 
 # Docs
 
-- [How to Order a Domesday Duplicator (DdD) for Dummies](https://github.com/harrypm/DomesdayDuplicator/wiki/How-To-Order)
+- [Direct Order a DdD](https://ko-fi.com/s/97b9410ba1)
+
+- [How to fabricate the DdD for Dummies](https://github.com/harrypm/DomesdayDuplicator/wiki/How-To-Order)
 
 - [Primary Usage Docs](https://github.com/harrypm/DomesdayDuplicator/wiki/)
 
